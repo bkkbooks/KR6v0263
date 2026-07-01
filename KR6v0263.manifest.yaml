@@ -1,0 +1,42 @@
+canonical_identifier: bkk:krp/KR6v0263/v1
+canonical_location: https://kanripo.org/bkk/KR6v0263/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 馬敬賢五十人等造像記
+  identifiers:
+    alt_id:
+    - I01n0056
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/I/I01/I01n0056.xml
+    old_id: I01n0056
+  edition:
+    short: bkk
+editions:
+- short: 佛拓
+  label: 佛拓
+  source_xml_id: wit.orig
+- short: I
+assets:
+  parts:
+  - {seq: 0, filename: KR6v0263_000.yaml, hash: 'sha256:8ef1e407b39d4996e815b7265be533658dbca04c3b4898649cc61816d3e2c8bb'}
+  - {seq: 1, filename: KR6v0263_001.yaml, hash: 'sha256:47be3f5b966dfe2466856e9ac2132ed0a2f1c5e9a2a7391bf083a84c57c526f8'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6v0263_001.markers.yaml, hash: 'sha256:1f6927d4a95cd7d19eb75dab3536fc3aa10c077897aad6bfce3461b33df3dbf4'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6v0263_I_001-juan-start
+    span:
+    - body
+    - 0
+    - 142
+  label: 馬敬賢五十人等造像記
+  type: juan
+  level: 1
+hash: sha256:909ce6ecdbca69f4e9ef43afc067117750ca3b15150a8258e2bb5066e4c8c84f
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

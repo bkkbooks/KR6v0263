@@ -1,0 +1,19 @@
+canonical_identifier: bkk:krp/KR6v0263/i/v1/juan/1
+seq: 1
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 族齊保三年歲在壬申四月草三日建夫至理沖凝絶詮數之表法身虛洞超有無之境是故如來欲使迷駕回輪異路改轍故託跡形名以曉未悟邑主馬敬賢合邑五十人等各捨家珍敬造石像一區雕飾莊嚴鏤形精麗伏願皇帝國祚永延師僧父母超越三界託趣道場彌勒出世故能刊石鐫芳用宣賢劫當陽像主馬雄連清信奴清信江要姬清信堂女養安生
+  hash: sha256:570d11082f2679be4bc699d93e9cd7a4e8a037034a9697c1b1ac4f2c47a59967
+  markers:
+  - {type: 'cbeta:juan-start', offset: 0, content: 馬敬賢五十人等造像記, id: KR6v0263_I_001-juan-start, juan_n: '001', jhead: 馬敬賢五十人等造像記}
+metadata:
+  title: 馬敬賢五十人等造像記
+  edition:
+    short: i
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/I/I01/I01n0056.xml
+    old_id: I01n0056
+hash: sha256:47be3f5b966dfe2466856e9ac2132ed0a2f1c5e9a2a7391bf083a84c57c526f8
