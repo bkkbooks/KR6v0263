@@ -22,9 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6v0263_000.yaml, hash: 'sha256:8ef1e407b39d4996e815b7265be533658dbca04c3b4898649cc61816d3e2c8bb'}
-  - {seq: 1, filename: KR6v0263_001.yaml, hash: 'sha256:47be3f5b966dfe2466856e9ac2132ed0a2f1c5e9a2a7391bf083a84c57c526f8'}
+  - {seq: 1, filename: KR6v0263_001.yaml, hash: 'sha256:69b4928be0ca9e2ff5e2b695cf8855e7c492f03c7afcb184b308b34f9c3998d2'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6v0263_001.markers.yaml, hash: 'sha256:1f6927d4a95cd7d19eb75dab3536fc3aa10c077897aad6bfce3461b33df3dbf4'}
+  - {seq: 0, role: markers, filename: assets/KR6v0263_000.markers.yaml, hash: 'sha256:b25bb7a609189f2dd036ea4d9bf2fb99006c27ea65d05f8948ac97a1e1cd96bd'}
+  - {seq: 1, role: markers, filename: assets/KR6v0263_001.markers.yaml, hash: 'sha256:f3e032cd7fee9acdea52e496a0fe32ed1ae48de5f67dcda5d5b3badff35d888b'}
 table_of_contents:
 - ref:
     seq: 1
@@ -36,7 +37,4 @@ table_of_contents:
   label: 馬敬賢五十人等造像記
   type: juan
   level: 1
-hash: sha256:909ce6ecdbca69f4e9ef43afc067117750ca3b15150a8258e2bb5066e4c8c84f
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:6f33da1d351868bb36440ecdec3eeaaf61dfd69c0cf6d46ca5ae11621f2ee2df

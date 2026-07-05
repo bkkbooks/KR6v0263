@@ -16,12 +16,10 @@ markers:
   - {type: indent, offset: 1, content: 　, id: KR6v0263_I_001-bkkind1}
   - {type: punctuation, offset: 1, content: □, id: KR6v0263_I_001-bkkpn4}
   - {type: punctuation, offset: 2, content: □, id: KR6v0263_I_001-bkkpn5}
-  - {type: substitution, offset: 11, original: 廿, replacement: 草, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3861}}
   - {type: punctuation, offset: 15, content: 。, id: KR6v0263_I_001-bkkpn6}
   - {type: line-break, offset: 15, content: '', id: KR6v0263_I_001-0145b02, ed: I, 'n': 0145b02}
   - {type: indent, offset: 15, content: 　, id: KR6v0263_I_001-bkkind2}
   - {type: punctuation, offset: 20, content: 。, id: KR6v0263_I_001-bkkpn7}
-  - {type: substitution, offset: 20, original: 絕, replacement: 絶, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4557}}
   - {type: variant, offset: 21, length: 1, content: 詮, 佛拓: 󷡮}
   - {type: variant, offset: 22, length: 1, content: 數, 佛拓: 󷡯}
   - {type: punctuation, offset: 25, content: 。, id: KR6v0263_I_001-bkkpn8}
@@ -29,10 +27,8 @@ markers:
   - {type: punctuation, offset: 29, content: 。, id: KR6v0263_I_001-bkkpn9}
   - {type: line-break, offset: 29, content: '', id: KR6v0263_I_001-0145b03, ed: I, 'n': 0145b03}
   - {type: indent, offset: 29, content: 　, id: KR6v0263_I_001-bkkind3}
-  - {type: substitution, offset: 31, original: 无, replacement: 無, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0024}}
   - {type: punctuation, offset: 34, content: 。, id: KR6v0263_I_001-bkkpn10}
   - {type: punctuation, offset: 38, content: 。, id: KR6v0263_I_001-bkkpn11}
-  - {type: substitution, offset: 42, original: 迴, replacement: 回, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3886}}
   - {type: line-break, offset: 43, content: '', id: KR6v0263_I_001-0145b04, ed: I, 'n': 0145b04}
   - {type: indent, offset: 43, content: 　, id: KR6v0263_I_001-bkkind4}
   - {type: punctuation, offset: 44, content: 。, id: KR6v0263_I_001-bkkpn12}
@@ -101,4 +97,4 @@ markers:
   - {type: punctuation, offset: 140, content: ．, id: KR6v0263_I_001-bkkpn48}
   - {type: xml-element, offset: 142, content: '', id: pI01p0145c0101_end, name: p, role: close, attrs: {'cb:type': pre, 'xml:id': pI01p0145c0101}}
   back: []
-hash: sha256:1f6927d4a95cd7d19eb75dab3536fc3aa10c077897aad6bfce3461b33df3dbf4
+hash: sha256:f3e032cd7fee9acdea52e496a0fe32ed1ae48de5f67dcda5d5b3badff35d888b
