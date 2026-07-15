@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 族齊保三年歲在壬申四月廿三日建夫至理沖凝絕詮數之表法身虛洞超有无之境是故如來欲使迷駕迴輪異路改轍故託跡形名以曉未悟邑主馬敬賢合邑五十人等各捨家珍敬造石像一區雕飾莊嚴鏤形精麗伏願皇帝國祚永延師僧父母超越三界託趣道場彌勒出世故能刊石鐫芳用宣賢劫當陽像主馬雄連清信奴清信江要姬清信堂女養安生
-  hash: sha256:9dfd26b211373423a17750be9df2bb711805d2a5a6aeedb4b0c5ce850ec044a2
+  text: 族齊保三年歲在壬申四月草三日建夫至理沖凝絶詮數之表法身虛洞超有無之境是故如來欲使迷駕回輪異路改轍故託迹形名以曉未悟邑主馬敬賢合邑五十人等各捨家珍敬造石像一區雕飾莊嚴鏤形精麗伏願皇帝國祚永延師僧父母超越三界託趣道場彌勒出世故能刊石鐫芳用宣賢劫當陽像主馬雄連清信奴清信江要姬清信堂女養安生
+  hash: sha256:934f72fe88e15dc6bc8a48b4963581876cd0a071ed7942ba074674bc8d048e1e
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 馬敬賢五十人等造像記, id: KR6v0263_I_001-juan-start, juan_n: '001', jhead: 馬敬賢五十人等造像記}
 metadata:
@@ -16,4 +16,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/I/I01/I01n0056.xml
     old_id: I01n0056
-hash: sha256:69b4928be0ca9e2ff5e2b695cf8855e7c492f03c7afcb184b308b34f9c3998d2
+hash: sha256:adaf46b9457e131cb99f3b7972ce5fcd196763e107d2e7afa39a0ab13ff88225
